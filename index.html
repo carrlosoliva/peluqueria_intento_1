@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dania Peluquerías</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#745c00",
+                    "on-error": "#ffffff",
+                    "secondary": "#735c00",
+                    "off-white": "#F9F9F9",
+                    "surface-variant": "#e2e2e2",
+                    "on-background": "#1a1c1c",
+                    "inverse-primary": "#c6c6c6",
+                    "primary": "#000000",
+                    "surface-container-high": "#e8e8e8",
+                    "outline-variant": "#cfc4c5",
+                    "on-tertiary-fixed-variant": "#8e0f28",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container": "#eeeeee",
+                    "secondary-fixed-dim": "#e9c349",
+                    "surface": "#f9f9f9",
+                    "on-primary-fixed": "#1b1b1b",
+                    "inverse-surface": "#2f3131",
+                    "background": "#f9f9f9",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#5e5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb3b5",
+                    "on-surface-variant": "#4c4546",
+                    "primary-container": "#1b1b1b",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "secondary-fixed": "#ffe088",
+                    "tertiary": "#000000",
+                    "wine-rich": "#630317",
+                    "surface-container-low": "#f3f3f4",
+                    "inverse-on-surface": "#f0f1f1",
+                    "surface-dim": "#dadada",
+                    "gold-muted": "#D2A571",
+                    "on-tertiary-fixed": "#40000b",
+                    "silver-gray": "#BABABA",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed": "#241a00",
+                    "tertiary-container": "#40000b",
+                    "secondary-container": "#fed65b",
+                    "surface-container-highest": "#e2e2e2",
+                    "outline": "#7e7576",
+                    "on-primary-container": "#848484",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-surface": "#1a1c1c",
+                    "primary-fixed": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#ffdada",
+                    "on-tertiary-container": "#e25160",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#474747"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "section-gap": "120px",
+                    "base": "8px",
+                    "margin-desktop": "80px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "body-lg": [
+                            "Montserrat"
+                    ],
+                    "headline-lg-mobile": [
+                            "Playfair Display"
+                    ],
+                    "headline-lg": [
+                            "Playfair Display"
+                    ],
+                    "label-lg": [
+                            "Montserrat"
+                    ],
+                    "display-lg": [
+                            "Playfair Display"
+                    ],
+                    "label-sm": [
+                            "Montserrat"
+                    ],
+                    "body-md": [
+                            "Montserrat"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-lg": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "56px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.03em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d2a571' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden">
+<!-- 1. FIXED TOP NAV -->
+<header class="bg-surface/90 backdrop-blur-md text-primary font-headline-md text-headline-md fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 transition-colors duration-300">
+<div class="flex items-center gap-4">
+<button aria-label="Menu" class="material-symbols-outlined hover:text-gold-muted transition-colors duration-300">menu</button>
+<img alt="Dania Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhSHFId_uaysDBIAkRJbIheinqYCu9W9L6m0TfFfkAywhhTmgc5Pays1FfQFd2mzEZFBMOFXEuD7-i4UeAb9xda_KdceCiXRw2WPVFY1abkPka8PUfVrVOQPOD1jFNtzVF0kip8_rKE7rzrAtiEq5CuuEL5NnlXCvDILMe8U9X_yPR5jYLgADX0crqY3evAbr5cvdSYc71zxqOvsmBeATyU2oiJwIyKHgP1K56NMisPwi2dV9XWkwGbgLQ"/>
+</div>
+<button class="flex items-center gap-1 font-label-sm text-label-sm uppercase tracking-wider text-primary border border-primary px-3 py-1.5 rounded hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Encuéntranos</span>
+</button>
+</header>
+<!-- 2. HERO -->
+<section class="relative h-[90vh] min-h-[600px] flex items-center justify-center pt-16">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/80 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A striking portrait of a woman with flawless, salon-styled hair in a high-end, minimalist salon setting. The lighting is soft and flattering, creating a premium, modern aesthetic. The background features subtle architectural details and a warm, elegant atmosphere. The overall mood is sophisticated, authoritative, and welcoming, reflecting a luxury boutique experience." src="https://lh3.googleusercontent.com/aida/ADBb0uh9OOOmYq6Q8N9LQdQJ-T_NOsMIiQ2YUXHkfM4LhEoQ9cMgoo1uVFMUeCk-mQ3lhq-a40vHkhIRrapu0hJFL7Zh_6iz9iVAuxbqXb08tdY2XwUm4vexE-4TgShXPxBAFCi2fBK6pvsxt5Ft_AW_wKJm_iYEj81Cyn32trTtx2fpphtUBuVaj1-vulBJTWwu8ZoRRP-01sADfUytj9OKmtqUDoPWTnIPAye1V2E_tmPrST2d_79U1Orm8g"/>
+</div>
+<div class="relative z-20 text-center px-margin-mobile flex flex-col items-center">
+<span class="inline-block bg-gold-muted/20 text-gold-muted font-label-sm text-label-sm uppercase tracking-wider py-1 px-3 rounded-full mb-6 border border-gold-muted/30">Más de 45 años de experiencia</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-lg md:text-display-lg text-off-white mb-4 max-w-2xl mx-auto drop-shadow-lg">Tu mejor versión empieza aquí</h1>
+<p class="font-body-lg text-body-lg text-surface-variant mb-8 max-w-xl mx-auto drop-shadow-md">Más de 30 salones en España. Sin cita previa. Desde 1977.</p>
+<div class="flex flex-col sm:flex-row gap-4 w-full max-w-md mx-auto">
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 px-8 rounded hover:bg-gold-muted hover:text-primary transition-colors shadow-lg">Encuentra tu salón</button>
+<button class="w-full bg-transparent border border-off-white text-off-white font-label-lg text-label-lg py-4 px-8 rounded hover:bg-off-white/10 transition-colors">Ver servicios</button>
+</div>
+</div>
+</section>
+<!-- 3. TRUST BAR -->
+<section class="bg-surface border-b border-outline-variant py-4 px-margin-mobile">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-muted">workspace_premium</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">+45 años de experiencia</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-muted">location_on</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">+30 salones en España</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-muted">group</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Unisex: mujer, hombre y niño</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-gold-muted">content_cut</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sin cita previa</span>
+</div>
+</div>
+</section>
+<!-- 4. FEATURED SERVICES -->
+<section class="py-16 md:py-section-gap px-margin-mobile bg-background bg-pattern">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-center mb-12">Nuestros servicios</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card 1 -->
+<div class="bg-surface group cursor-pointer border border-outline-variant/30 hover:border-gold-muted/50 transition-colors duration-300">
+<div class="aspect-[1.6] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A close-up shot of a sophisticated, modern hairstyle with a natural, effortless look. The setting is a bright, minimalist salon with soft, even lighting. The hair has subtle texture and movement, reflecting a premium, high-fashion editorial aesthetic. The overall mood is elegant and refined, perfectly aligned with a luxury boutique salon experience." src="https://lh3.googleusercontent.com/aida/ADBb0ugmYqnqPSXSC4KhdSXZoQDho0_NOraAKs-cVWVOORWyf3aHIcoUgIHLF4UyePH7OcCLvUclU6gf992z9qyFUrkaLba0WZQsM9QC9SLQPmezByMCcF9oHWsxlNjh0D_wXYhNi7IqVGWrEmwm9GbjEtS08wA-DrUGcP5QM0S_EWq1RCfZ9XI0FcCqLQxwU93gD1RAb91qNbTV5W2d59HCdt7njxAl1ZXvmMJf1iB2X5iBW5lT2hHOhGcPrg"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md mb-2">Peinados y Recogidos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Estilos elegantes para cualquier ocasión especial.</p>
+<button class="font-label-sm text-label-sm text-primary group-hover:text-gold-muted transition-colors flex items-center gap-1 uppercase tracking-wider">
+                            Ver más <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface group cursor-pointer border border-outline-variant/30 hover:border-gold-muted/50 transition-colors duration-300">
+<div class="aspect-[1.6] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant, close-up photograph showcasing rich, multi-dimensional hair color, specifically highlighting a warm chestnut tone. The image is taken in a clean, modern salon environment with bright, natural-looking light that enhances the hair's shine and texture. The aesthetic is premium and minimalist, focusing entirely on the quality of the coloring service." src="https://lh3.googleusercontent.com/aida/ADBb0ugEpn0gHQ7_I6nEvZpDDAbJa9_0TjjPiswoEXlo1l1GihHK0H5n0VAW7hlAn5VxFD1-aT0WLTdRPYEXNVW-p05xaytm07EFwB7YFpyC0uRcX1uE6k2qw7du-W64-8zXJk4kumU4FgRMT-XlRdN0mRLeCvrm8xFyO2uZ9ZiO18RhnywkMFYThwVR980o-0Tt5VgEi-D1RaWYoh3YweKeYhNJaDhsr6Udvk_RwvUuSL61Eb3buZJ18KUJLs0"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md mb-2">Coloración</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Técnicas avanzadas para un color vibrante y duradero.</p>
+<button class="font-label-sm text-label-sm text-primary group-hover:text-gold-muted transition-colors flex items-center gap-1 uppercase tracking-wider">
+                            Ver más <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface group cursor-pointer border border-outline-variant/30 hover:border-gold-muted/50 transition-colors duration-300">
+<div class="aspect-[1.6] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A portrait of a man with a sharp, professional haircut in a modern salon setting. The lighting is crisp and clear, highlighting the precision of the cut and the clean lines of the style. The background is simple and uncluttered, contributing to a high-end, minimalist aesthetic. The mood is confident and sophisticated." src="https://lh3.googleusercontent.com/aida/ADBb0ugu1hcnXPUNoYuS1q-atrFMXUAYu2FmBmvXCfsFPmNKbCL8yw-jyuhGRX8w-XGyT_KudmaVq-AFjRtcTcTk6qca3p4Shtayk6qbZBDOrqrOFBqlRQxzIezJyhTdDERPcV-b1pgSD7tBhdldpOakFDwAkP7QQ5s2mHIiQ0J-sdPe9chzKNTG1W6vU8el4xvkTGwvETv37GkE1GY4KEkPD4TykvltArwL1p2vyhHGbdneX_X31gWFtLV1lPc"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md mb-2">Corte Caballero</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Estilos clásicos y modernos adaptados a ti.</p>
+<button class="font-label-sm text-label-sm text-primary group-hover:text-gold-muted transition-colors flex items-center gap-1 uppercase tracking-wider">
+                            Ver más <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. WHY CHOOSE US -->
+<section class="bg-primary text-off-white py-16 px-margin-mobile">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-center mb-12 text-gold-muted">¿Por qué confiar en Dania?</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-display-lg text-gold-muted mb-4 opacity-80" style="font-size: 48px;">history</span>
+<h3 class="font-label-lg text-label-lg">Desde 1977</h3>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-display-lg text-gold-muted mb-4 opacity-80" style="font-size: 48px;">storefront</span>
+<h3 class="font-label-lg text-label-lg">Más de 30 salones</h3>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-display-lg text-gold-muted mb-4 opacity-80" style="font-size: 48px;">schedule</span>
+<h3 class="font-label-lg text-label-lg">Sin cita previa</h3>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-display-lg text-gold-muted mb-4 opacity-80" style="font-size: 48px;">verified</span>
+<h3 class="font-label-lg text-label-lg">Profesionales certificados</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. BEFORE & AFTER GALLERY -->
+<section class="py-16 bg-surface px-margin-mobile">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-center mb-12">Resultados que hablan por sí solos</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
+<img class="w-full h-64 object-cover" data-alt="A side-by-side comparison image showing a dramatic hair transformation. The before and after shots are presented in a clean, minimalist layout with soft, even lighting that highlights the quality of the work. The setting is a modern, high-end salon. The aesthetic is professional and focused on the results, evoking a sense of trust and expertise." src="https://lh3.googleusercontent.com/aida/ADBb0uiPHALfYSLrFxLXTXhVQmoBIGie61aceqdQdsyxZ5R_FQJvfcxbv8N84bnLdFJXo8upHd4Z-SBgzoE9Jyzv4fhCYxCA5rO8nNDBwWzLPNudS60wdTC1m-I4CpzuDH0dCHCgwG3T8nQkxQm9Cn8fI5WbMpqfG2F6dIIBpzfKon0QXO7xyeBZ43l8erionR7y8ZM5aLtBLWgm2y5piMAOZ9m8wxnlmPYUVXGGAU5uIbbqNdDcYfs5NhOp4KI"/>
+<img class="w-full h-64 object-cover" data-alt="A detailed photograph showcasing a complex balayage technique on long hair. The image is taken in a well-lit, minimalist salon environment, focusing entirely on the subtle transitions of color and the healthy shine of the hair. The visual style is premium and editorial, reflecting the high standards of a luxury boutique salon." src="https://lh3.googleusercontent.com/aida/ADBb0uhMnnK4UKhNevjhEIPn82rxc2x1RyEkBnI1D40u9DY9jQLHgkzTo1pF3keHdKro5AMvxrTiODWkPqc8nR1aFNQlphXjC8PDswIO3ixNK3BsZF0IwR4e0vJpMiAqzAJT2XGQoA-JCZGHudkQNv_7Tc6RpOWgaaqOtpcReeE6-rIHPrfnb6LpErrsyAJA1AIAH5bave3CpNM8AQxHgt3Wu5AJLHiAM-H_gFxyt_tvZPARIP5kqgSbGBf1GQ"/>
+<img class="w-full h-64 object-cover hidden md:block" data-alt="A close-up of a vibrant, perfectly styled copper blonde hair color. The image is bright and modern, with soft lighting that accentuates the texture and dimension of the hair. The setting is a pristine, high-end salon, and the aesthetic is sophisticated and minimalist, focusing on the artistry of the hair coloring process." src="https://lh3.googleusercontent.com/aida/ADBb0ujaNqgaJunburN3Rp-P-zHt93xjC4ELibF3bj_m7lQl9yw_vzYLjUa0R6_XQChCinnITrK1G3LnNDEfdi3D9kK43ese52Z58jcZ5rrB3iP2uoya_UELP3BX2veme7PBVtwFkuUuwMPN1DAUE6-h457Llq9v495T7RVyoqTkvl6Skss0CrC4B5DPODRWdq7rCxXAKVYDHWQ_GCLDTZl9P7zGBvhhU_Zd_YT1kwZzw1imedG_aYT6xVuJfQ"/>
+</div>
+<div class="text-center">
+<button class="font-label-lg text-label-lg text-primary border border-primary py-3 px-6 rounded hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center gap-2 mx-auto">
+                    Síguenos en Instagram @daniapeluquerias
+                </button>
+</div>
+</div>
+</section>
+<!-- 7. HAIR TREATMENTS -->
+<section class="py-16 bg-background px-margin-mobile">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2">
+<img class="w-full h-auto object-cover rounded-sm shadow-xl" data-alt="A professional photograph demonstrating a luxury hair hydration treatment in progress. The scene is set in a modern, minimalist salon with soft, flattering lighting. The focus is on the application of the treatment, highlighting the care and expertise involved. The aesthetic is serene, premium, and focused on wellness and high-quality hair care." src="https://lh3.googleusercontent.com/aida/ADBb0uiCjj6uOml467gzAclOmwb5xBFC8dJ2NGZ8dIsWZrQkyD0j0jci6W6WIvUq1hQZ5SohmanIqEHUwmhsqmj1KAPiHatCzudaR4_OZiBIVuN9zMkpVr4bZ-dRD4jE-SuLWyZzyCw191-iDma2YN7DONcI0W9M-fCM_uXhfXCzJPXU0ZLQBxO05yUJJjkx9RQ5kuN2MOHKxc1cBC8jaArpI8cYulGFivZuf-4QZB0vE6B1Lu3jTGiRLhVLt7o"/>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg mb-8">Cuida tu cabello con los mejores tratamientos</h2>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3 border-b border-outline-variant/30 pb-2">
+<span class="material-symbols-outlined text-gold-muted">water_drop</span>
+<span class="font-body-lg text-body-lg">Hidratación Profunda</span>
+</li>
+<li class="flex items-center gap-3 border-b border-outline-variant/30 pb-2">
+<span class="material-symbols-outlined text-gold-muted">spa</span>
+<span class="font-body-lg text-body-lg">Tratamiento Anticaída</span>
+</li>
+<li class="flex items-center gap-3 border-b border-outline-variant/30 pb-2">
+<span class="material-symbols-outlined text-gold-muted">healing</span>
+<span class="font-body-lg text-body-lg">Restauración Capilar</span>
+</li>
+<li class="flex items-center gap-3 border-b border-outline-variant/30 pb-2">
+<span class="material-symbols-outlined text-gold-muted">auto_awesome</span>
+<span class="font-body-lg text-body-lg">Alisado de Keratina</span>
+</li>
+</ul>
+<button class="bg-primary text-on-primary font-label-lg text-label-lg py-3 px-6 rounded hover:bg-gold-muted hover:text-primary transition-colors">Ver todos los tratamientos</button>
+</div>
+</div>
+</section>
+<!-- 10. CENTRAL CTA BANNER -->
+<section class="bg-gold-muted text-primary py-12 px-margin-mobile text-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg mb-2">Sin cita previa. Entra cuando quieras.</h2>
+<p class="font-body-lg text-body-lg mb-6">Te esperamos en tu salón más cercano</p>
+<button class="bg-primary text-on-primary font-label-lg text-label-lg py-3 px-8 rounded hover:bg-surface hover:text-primary transition-colors shadow-lg">Localiza tu salón</button>
+</section>
+<!-- 13. FOOTER -->
+<footer class="bg-primary dark:bg-on-background w-full pt-section-gap pb-24 flex flex-col items-center text-center px-margin-mobile">
+<div class="font-headline-lg text-headline-lg text-gold-muted mb-4">DANIA</div>
+<p class="font-body-md text-body-md text-off-white mb-8">Excelencia en Peluquería Unisex.</p>
+<div class="flex flex-wrap justify-center gap-6 mb-8">
+<a class="font-body-md text-body-md text-silver-gray hover:text-off-white transition-colors" href="#">Aviso Legal</a>
+<a class="font-body-md text-body-md text-silver-gray hover:text-off-white transition-colors" href="#">Privacidad</a>
+<a class="font-body-md text-body-md text-silver-gray hover:text-off-white transition-colors" href="#">Cookies</a>
+<a class="font-body-md text-body-md text-silver-gray hover:text-off-white transition-colors" href="#">Sitemap</a>
+</div>
+<div class="font-body-md text-body-md text-silver-gray">© 2026 Dania Peluquerías.</div>
+</footer>
+<!-- BOTTOM NAV BAR (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-2 pb-safe bg-surface dark:bg-primary border-t border-outline-variant dark:border-on-primary-fixed-variant shadow-[0_-4px_12px_rgba(210,165,113,0.08)] md:hidden z-50">
+<a class="flex flex-col items-center justify-center text-gold-muted font-bold py-2" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-silver-gray py-2 hover:text-gold-muted transition-colors" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-label-sm text-label-sm mt-1">Reserva</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-silver-gray py-2 hover:text-gold-muted transition-colors" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-sm text-label-sm mt-1">Salones</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-silver-gray py-2 hover:text-gold-muted transition-colors" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm mt-1">WhatsApp</span>
+</a>
+</nav>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-20 right-4 md:bottom-8 md:right-8 bg-[#25D366] text-white p-3 rounded-full shadow-lg hover:scale-110 transition-transform z-40 flex items-center justify-center" href="#">
+<span class="material-symbols-outlined" style="font-size: 32px;">chat</span>
+</a>
+</body></html>
